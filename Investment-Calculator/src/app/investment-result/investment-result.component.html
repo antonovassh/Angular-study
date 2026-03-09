@@ -1,0 +1,25 @@
+<section class="user-results" *ngIf="results.length > 0">
+  <h2 class="user-results__title">Yearly investment results</h2>
+
+  <table class="user-results__table">
+    <thead>
+      <tr>
+        <th>Year</th>
+        <th>Investment Value</th>
+        <th>Interest (Year)</th>
+        <th>Total Interest</th>
+        <th>Invested Capital</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let entry of results">
+        <td>{{ entry.year }}</td>
+        <td>{{ entry.valueEndOfYear | currency }}</td>
+        <td>{{ entry.interest | currency }}</td>
+        <td>{{ entry.totalInterest | currency }}</td>
+        <td>{{ entry.totalAmountInvested | currency }}</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+

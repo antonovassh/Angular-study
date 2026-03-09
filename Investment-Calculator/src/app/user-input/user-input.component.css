@@ -1,0 +1,77 @@
+.user-input {
+  margin: 2rem auto;
+  max-width: 700px;
+  padding: 1.5rem 2rem;
+  background: linear-gradient(135deg, #0b3d0b, #166b16);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  color: #f0fff0;
+}
+
+.user-input__title {
+  margin: 0 0 1rem;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.user-input__form {
+  width: 100%;
+}
+
+.user-input__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+}
+
+.user-input__field {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+}
+
+.user-input__field span {
+  margin-bottom: 0.35rem;
+  font-weight: 500;
+}
+
+.user-input__field input {
+  padding: 0.4rem 0.6rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background-color: rgba(0, 0, 0, 0.2);
+  color: #ffffff;
+}
+
+.user-input__field input:focus {
+  outline: 2px solid #c8ffb0;
+  outline-offset: 1px;
+}
+
+.user-input__actions {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.user-input__button {
+  padding: 0.5rem 1.5rem;
+  border-radius: 999px;
+  border: none;
+  background-color: #c8ffb0;
+  color: #0b3d0b;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.user-input__button:hover {
+  background-color: #b0f39a;
+  transform: translateY(-1px);
+}
+
+.user-input__button:active {
+  transform: translateY(0);
+}
+

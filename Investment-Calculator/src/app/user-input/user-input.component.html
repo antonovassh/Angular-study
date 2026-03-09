@@ -1,0 +1,50 @@
+<section class="user-input">
+  <h2 class="user-input__title">Enter your investment details</h2>
+
+  <form class="user-input__form" (ngSubmit)="onCalculate()">
+    <div class="user-input__grid">
+      <label class="user-input__field">
+        <span>Initial Investment</span>
+        <input
+          type="number"
+          [(ngModel)]="investment.initialInvestment"
+          name="initialInvestment"
+        />
+      </label>
+
+      <label class="user-input__field">
+        <span>Annual Investment</span>
+        <input
+          type="number"
+          [(ngModel)]="investment.annualInvestment"
+          name="annualInvestment"
+        />
+      </label>
+
+      <label class="user-input__field">
+        <span>Expected Return</span>
+        <input
+          type="number"
+          [(ngModel)]="investment.expectedReturn"
+          name="expectedReturn"
+        />
+      </label>
+
+      <label class="user-input__field">
+        <span>Duration</span>
+        <input
+          type="number"
+          [(ngModel)]="investment.duration"
+          name="duration"
+        />
+      </label>
+    </div>
+
+    <div class="user-input__actions">
+      <button type="submit" class="user-input__button">Calculate</button>
+    </div>
+  </form>
+</section>
+
+<app-investment-result [results]="results"></app-investment-result>
+
